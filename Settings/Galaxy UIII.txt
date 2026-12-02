@@ -5,7 +5,7 @@ m_ShowRouteFixName:1
 m_ShowRouteETA:1
 m_ShowCalculatedHeading:1
 m_ShowSimulatedData:0
-m_TransitionAltitude:8000
+m_TransitionAltitude:7000
 m_AllowConcernedACTagDown:1
 m_CenterlineDme:0.0
 m_CenterlineLength:20.0
@@ -40,14 +40,14 @@ m_LockShowRouteWhenAccepting:0
 m_VoiceAtisBuilderUrl:https://vatis.ru/atis.php?c=E71E9B7&arrp=$atisairport&arr=$arrrwy($atisairport)&dep=$deprwy($atisairport)&info=$atiscode
 m_DoNotUseAcceptedColor:0
 m_DoNotUseRefusedColor:0
-SET_TransparentAcListBackground:1
+SET_TransparentAcListBackground:0
 m_PutIncomingCoordinationToFirst:1
 m_AutoProxyMode:0
 m_TransparentAcListSelectedBackground:0
 m_TransparentDetailedTagBackground:1
 m_TransparentDetailedTagSelectedItemBackground:0
 m_AllowDirectBeyondCOPX:0
-m_ShowAtisLetterInMETAR:1
+m_ShowAtisLetterInMETAR:0
 m_ShowCLAMWarnings:0
 m_ShowRAMWarning:0
 m_MagneticNorthUp:1
@@ -140,7 +140,7 @@ m_ShowTitle:1
 m_ShowTitleFileName:1
 m_ShowTitleController:1
 m_ShowTitlePrimaryFreq:1
-m_ShowTitleAtisFreq:1
+m_ShowTitleAtisFreq:0
 m_ShowTitleClock:1
 m_ShowTitleLeader:1
 m_ShowTitleFilter:1
@@ -151,8 +151,8 @@ m_ShowCTRControllers:1
 m_ShowAPPControllers:1
 m_ShowTWRControllers:1
 m_ShowGNDControllers:1
-m_ShowATISControllers:0
-m_ShowOBSControllers:0
+m_ShowATISControllers:1
+m_ShowOBSControllers:1
 m_ShowUnidentifiedControllers:1
 m_ShowFreqUsers:1
 m_ShowAtisUsers:1
@@ -167,16 +167,16 @@ m_ConnectDEPtoSEL:0
 m_ConnectSILtoTOP:0
 m_ScreenNumber:0
 m_ScreenPosition:0
-m_ScreenMaximized:1
-m_ShowTitleSelectedAc:1
+m_ScreenMaximized:0
+m_ShowTitleSelectedAc:0
 m_PlanesListX:1053
 m_PlanesListY:24
-m_MetarListX:817
-m_MetarListY:39
+m_MetarListX:133
+m_MetarListY:47
 m_VoiceListX:1175
 m_VoiceListY:54
-m_ControllerListX:973
-m_ControllerListY:24
+m_ControllerListX:0
+m_ControllerListY:47
 m_ShowPlaneRangeRingsTracked:0
 m_ShowPlaneRangeRingsUntracked:0
 m_PlaneRangeRingsDistance1:1.5
@@ -224,62 +224,62 @@ ATIS4:
 PROFILE:UIII_CTR:500:6
 ATIS2:"Irkutsk Control" - "Иркутск Контроль"
 ATIS3:ATC up to UNL | AIRAC 2513 or later is required
-ATIS4:Covering the entire Irkutsk FIR | You have feedback? Submit it at vats.im/UIxx!
+ATIS4:Covering the entire Irkutsk FIR | You have feedback? Submit it at https://siberia.vatrus.info/discord!
 PROFILE:UIII_W_CTR:500:6
 ATIS2:"Irkutsk Control" - "Иркутск Контроль"
 ATIS3:ATC up to UNL | AIRAC 2513 or later is required
-ATIS4:Covering the entire Irkutsk FIR | Sector West | You have feedback? Submit it at vats.im/UIxx!
+ATIS4:Covering the entire Irkutsk FIR | Sector West | You have feedback? Submit it at https://siberia.vatrus.info/discord!
 PROFILE:UIII_N_CTR:500:6
 ATIS2:"Irkutsk Control" - "Иркутск Контроль"
 ATIS3:ATC up to UNL | AIRAC 2513 or later is required
-ATIS4:Covering the entire Irkutsk FIR | Sector North | You have feedback? Submit it at vats.im/UIxx!
+ATIS4:Covering the entire Irkutsk FIR | Sector North | You have feedback? Submit it at https://siberia.vatrus.info/discord!
 PROFILE:UIII_E_CTR:500:6
 ATIS2:"Irkutsk Control" - "Иркутск Контроль"
 ATIS3:ATC up to UNL | AIRAC 2513 or later is required
-ATIS4:Covering the entire Irkutsk FIR | Sector East |  You have feedback? Submit it at vats.im/UIxx!
+ATIS4:Covering the entire Irkutsk FIR | Sector East | You have feedback? Submit it at https://siberia.vatrus.info/discord!
 PROFILE:UIII_APP:150:5
 ATIS2:"Irkutsk Approach" - "Иркутск Подход"
 ATIS3:ATC up to FL200 | AIRAC 2513 or later is required | When first contact, acknowledge information ATIS.
-ATIS4:Covering the entire Irkutsk | You have feedback? Submit it at vats.im/UIxx!
+ATIS4:Covering the entire Irkutsk | You have feedback? Submit it at https://siberia.vatrus.info/discord!
 PROFILE:UIII_R_APP:150:5
 ATIS2:"Irkutsk Radar" - "Иркутск Круг"
 ATIS3:ATC up to FL80 | AIRAC 2513 or later is required | When first contact, acknowledge information ATIS.
-ATIS4:Covering the entire Irkutsk | You have feedback? Submit it at vats.im/UIxx!
+ATIS4:Covering the entire Irkutsk | You have feedback? Submit it at https://siberia.vatrus.info/discord!
 PROFILE:UIII_TWR:50:4
 ATIS2:"Irkutsk Tower" - "Иркутск Вышка"
 ATIS3:AIRAC 2513 or later is required | Monitor ATIS on 126.900
-ATIS4:Covering the entire Irkutsk | You have feedback? Submit it at vats.im/UIxx!
+ATIS4:Covering the entire Irkutsk | You have feedback? Submit it at https://siberia.vatrus.info/discord!
 PROFILE:UIII_GND:20:3
 ATIS2:"Irkutsk Ground" - "Иркутск Руление"
 ATIS3:AIRAC 2513 or later is required | Monitor ATIS on 126.900
-ATIS4:Covering the entire Irkutsk | You have feedback? Submit it at vats.im/UIxx!
+ATIS4:Covering the entire Irkutsk | You have feedback? Submit it at https://siberia.vatrus.info/discord!
 PROFILE:UIBB_APP:150:5
 ATIS2:"Bratsk Approach" - "Братск Подход"
 ATIS3:ATC up to FL200 | AIRAC 2513 or later is required | When first contact, acknowledge information ATIS.
-ATIS4:Covering the entire Bratsk | You have feedback? Submit it at vats.im/UIxx!
+ATIS4:Covering the entire Bratsk | You have feedback? Submit it at https://siberia.vatrus.info/discord!
 PROFILE:UIBB_TWR:50:4
 ATIS2:"Bratsk Tower" - "Братск Вышка"
 ATIS3:AIRAC 2513 or later is required | Monitor ATIS on 127.200
-ATIS4:Covering the entire Bratsk | You have feedback? Submit it at vats.im/UIxx!
+ATIS4:Covering the entire Bratsk | You have feedback? Submit it at https://siberia.vatrus.info/discord!
 PROFILE:UIUU_APP:150:5
 ATIS2:"Ulan-Ude Approach" - "Улан-Удэ Подход"
 ATIS3:ATC up to FL200 | AIRAC 2513 or later is required | When first contact, acknowledge information ATIS.
-ATIS4:Covering the entire Ulan-Ude | You have feedback? Submit it at vats.im/UIxx!
+ATIS4:Covering the entire Ulan-Ude | You have feedback? Submit it at https://siberia.vatrus.info/discord!
 PROFILE:UIUU_TWR:50:4
 ATIS2:"Ulan-Ude Tower" - "Улан-Удэ Вышка"
 ATIS3:AIRAC 2513 or later is required | Monitor ATIS on 126.600
-ATIS4:Covering the entire Ulan-Ude | You have feedback? Submit it at vats.im/UIxx!
+ATIS4:Covering the entire Ulan-Ude | You have feedback? Submit it at https://siberia.vatrus.info/discord!
 PROFILE:UIAA_APP:150:5
 ATIS2:"Chita Approach" - "Чита Подход"
 ATIS3:ATC up to FL230 | AIRAC 2513 or later is required | When first contact, acknowledge information ATIS.
-ATIS4:Covering the entire Chita | You have feedback? Submit it at vats.im/UIxx!
+ATIS4:Covering the entire Chita | You have feedback? Submit it at https://siberia.vatrus.info/discord!
 PROFILE:UIAA_TWR:50:4
 ATIS2:"Chita Tower" - "Чита Вышка"
 ATIS3:AIRAC 2513 or later is required | Monitor ATIS on 134.800
-ATIS4:Covering the entire Chita | You have feedback? Submit it at vats.im/UIxx!
+ATIS4:Covering the entire Chita | You have feedback? Submit it at https://siberia.vatrus.info/discord!
 END
 VCCS
-Ts3Server:localhost
+Ts3Server:176.197.97.106
 Ts3Port:9988
 END
 PLUGINS
@@ -322,14 +322,14 @@ TopSky plugin:ACList/PREACTIVATION LIST/m_Resizable:1
 TopSky plugin:ACList/PREACTIVATION LIST/m_OrderingColumn:1
 TopSky plugin:ACList/PREACTIVATION LIST/m_Column_0: Callsign:10:0:10021:6:0:1:TopSky plugin:TopSky plugin:
 TopSky plugin:ACList/PREACTIVATION LIST/m_Column_1:  CFL:6:0:10002:12:99:1:TopSky plugin:TopSky plugin:TopSky plugin
-TopSky plugin:ACList/SECTOR LIST/m_Visible:1
-TopSky plugin:ACList/SECTOR LIST/m_X:1102
-TopSky plugin:ACList/SECTOR LIST/m_Y:43
+TopSky plugin:ACList/SECTOR LIST/m_Visible:0
+TopSky plugin:ACList/SECTOR LIST/m_X:299
+TopSky plugin:ACList/SECTOR LIST/m_Y:671
 TopSky plugin:ACList/SECTOR LIST/m_LineNumber:0
 TopSky plugin:ACList/SECTOR LIST/m_Resizable:1
 TopSky plugin:ACList/SECTOR LIST/m_OrderingColumn:1
-TopSky plugin:ACList/SECTOR LIST/m_Column_0:C/S:7:0:10021:6:141:1:TopSky plugin:TopSky plugin:TopSky plugin
-TopSky plugin:ACList/SECTOR LIST/m_Column_1:CFL:5:1:10002:12:99:1:TopSky plugin:TopSky plugin:TopSky plugin
+TopSky plugin:ACList/SECTOR LIST/m_Column_0: Callsign:10:0:10021:6:0:1:TopSky plugin:TopSky plugin:
+TopSky plugin:ACList/SECTOR LIST/m_Column_1:  CFL:6:0:10002:12:99:1:TopSky plugin:TopSky plugin:TopSky plugin
 TopSky plugin:ACList/Main VFR List/m_Visible:0
 TopSky plugin:ACList/Main VFR List/m_X:20
 TopSky plugin:ACList/Main VFR List/m_Y:20
@@ -402,8 +402,8 @@ TopSky plugin:ACList/Uncontrolled List 2/m_Resizable:1
 TopSky plugin:ACList/Uncontrolled List 2/m_OrderingColumn:1
 TopSky plugin:ACList/Uncontrolled List 2/m_Column_0: Callsign:10:0:10021:6:0:1:TopSky plugin:TopSky plugin:
 TopSky plugin:ACList/Uncontrolled List 2/m_Column_1: CFL:5:0:10002:12:99:1:TopSky plugin:TopSky plugin:TopSky plugin
-Euroscope timers plugin:x:1313
-Euroscope timers plugin:y:40
+Euroscope timers plugin:x:705
+Euroscope timers plugin:y:24
 Virtual Controller Assistant:SQK1:UIII:1
 Virtual Controller Assistant:SQK:0
 Virtual Controller Assistant:ALT1:UIII:GOLOS4C:5300:1
@@ -417,20 +417,4 @@ Virtual Controller Assistant:TOTCOL:16508866
 Virtual Controller Assistant:LDTCOL:3303589
 Virtual Controller Assistant:MODTCOL:8486256
 Virtual Controller Assistant:ALT2:UIII:BOGRA4C:5300:1
-CCAMS:ACList/Mode S EHS/m_Visible:0
-CCAMS:ACList/Mode S EHS/m_X:1072
-CCAMS:ACList/Mode S EHS/m_Y:170
-CCAMS:ACList/Mode S EHS/m_LineNumber:1
-CCAMS:ACList/Mode S EHS/m_Resizable:1
-CCAMS:ACList/Mode S EHS/m_OrderingColumn:1
-CCAMS:ACList/Mode S EHS/m_Column_0:P:1:0:507:876:0:1:CCAMS:CCAMS:
-CCAMS:ACList/Mode S EHS/m_Column_1:C/S:8:0:9:8:7:1:::
-CCAMS:ACList/Mode S EHS/m_Column_2:HDG:5:1:502:0:0:1:CCAMS::
-CCAMS:ACList/Mode S EHS/m_Column_3:Roll:5:1:503:0:0:1:CCAMS::
-CCAMS:ACList/Mode S EHS/m_Column_4:GS:4:1:504:0:0:1:CCAMS::
-TopSky plugin:ACList/Sector List/m_Column_2:RFL:7:1:22:0:0:1:::
-TopSky plugin:ACList/Sector List/m_Column_3:S:5:1:23:12:15:1:::
-vSMR:cpdlc_logon:UIXX
-vSMR:cpdlc_password:WbJGFHxgxKxjNhqDr
-vSMR:cpdlc_sound:1
 END
