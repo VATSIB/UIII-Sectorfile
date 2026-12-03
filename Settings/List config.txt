@@ -1,7 +1,7 @@
 SIL
 m_Visible:1
 m_X:0
-m_Y:84
+m_Y:69
 m_LineNumber:0
 m_Resizable:1
 m_OrderingColumn:14
@@ -53,31 +53,29 @@ m_Column:RMK:10:1:38:2:2:1:TopSky plugin:TopSky plugin:TopSky plugin:1:0.0
 END
 DEP
 m_Visible:1
-m_X:808
-m_Y:106
+m_X:0
+m_Y:206
 m_LineNumber:0
 m_Resizable:1
-m_OrderingColumn:-4
+m_OrderingColumn:4
 m_HeaderOnly:0
-m_Column:TIME:4:1:544:548:548:1:VCH:VCH:VCH:0:0.0
-m_Column:REQ:4:1:540:548:548:1:VCH:VCH:VCH:0:0.0
-m_Column:VFP:3:1:1:100:0:1:VFPC:VFPC::0:3.5
+m_Column:TIME:5:1:544:548:548:1:VCH:VCH:VCH:0:0.0
+m_Column:REQ:5:1:540:548:548:1:VCH:VCH:VCH:0:0.0
+m_Column:VFP:4:1:1:100:0:1:VFPC:VFPC::0:0.0
+m_Column:CALLSIGN:8:0:10021:8:20:1:TopSky plugin:::9:0.0
+m_Column:FR:2:1:63:0:0:1::::1:0.0
+m_Column:ATYP:6:1:70:2:0:1:TopSky plugin:TopSky plugin::1:0.0
 m_Column:STD:4:1:1:1:1:1:Ground Radar plugin:Ground Radar plugin:Ground Radar plugin:0:0.0
-m_Column:CALLSIGN:8:1:10021:6:0:1:TopSky plugin:TopSky plugin::0:3.5
-m_Column:ATYP:5:1:10028:0:0:1:TopSky plugin:::1:3.5
-m_Column:W:1:1:10032:0:0:1:TopSky plugin:::0:0.0
-m_Column::1:0:65:0:0:0::::0:0.0
-m_Column:FR:4:1:63:0:0:1::::1:0.0
 m_Column:ADEP:5:1:10007:7:1001:1:TopSky plugin::TopSky plugin:0:0.0
-m_Column:ADES:4:1:10008:7:39:1:TopSky plugin::TopSky plugin:1:0.0
+m_Column:ADES:5:1:10008:7:39:1:TopSky plugin::TopSky plugin:1:0.0
 m_Column:RFL:4:1:120:0:0:1:TopSky plugin:::2:0.0
 m_Column:RWY:3:1:10050:19:0:1:TopSky plugin:::1:0.0
 m_Column:SID:8:1:10011:17:0:1:TopSky plugin:::0:0.0
 m_Column:CFL:5:1:2001:2001:11:1:Alpha 5 PlugIn:Alpha 5 PlugIn::0:0.0
 m_Column:ASSR:5:1:10042:62:62:1:TopSky plugin:TopSky plugin:TopSky plugin:1:0.0
-m_Column:DCL:3:1:10128:27:155:1:TopSky plugin::TopSky plugin:0:0.0
+m_Column:DCL:4:1:10128:27:155:1:TopSky plugin::TopSky plugin:0:0.0
 m_Column:C:2:1:10046:27:155:1:TopSky plugin::TopSky plugin:0:0.0
-m_Column:TWY:4:1:2002:2002:2002:1:Alpha 5 PlugIn:Alpha 5 PlugIn:Alpha 5 PlugIn:0:0.0
+m_Column:TWY:3:1:2002:2002:2002:1:Alpha 5 PlugIn:Alpha 5 PlugIn:Alpha 5 PlugIn:0:0.0
 m_Column:STATUS:7:1:3:13:0:1:Ground Radar plugin:Ground Radar plugin::0:0.0
 m_Column:COM:3:1:80:32:32:1::::8:0.0
 m_Column:RMK:12:1:10059:2:2:1:TopSky plugin:TopSky plugin:TopSky plugin:0:0.0
